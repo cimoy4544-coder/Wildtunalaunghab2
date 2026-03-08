@@ -1,1 +1,2 @@
-# Wildtunalaunghab2
+## 🚀$SMILE **SMILE** is a community-based meme coin designed for speed, transparency, and of course... fun! ## 🌟 Why $SMILE? * **Community Driven:** Entirely community owned. * **LP Burned:** Security is our top priority. * **To the Moon:** Built with the spirit of wild adventure. ## 📊 Tokenomics * **Total Supply:** 1,000,000,000 $WILD * **Tax:** 0% Buy / 0% Sell * **Network:** 
+[Specify Network, eg: Solana / BSC] ## 🗺️ Roadmap ### Phase 1: Launch - Website & Social Media Launch. - Listing on DEX. ### Phase 2: Growth - 1,000+ Holders. - Collaboration with Influencers. ### Phase 3: Moon - Listing on CEX. - Wildtuna NFT Ecosystem. --- *Disclaimer: Investing in meme coins carries high risks. Use cold cash!*
